@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Delegated engineering and retained accountability</title>
+<desc id="desc">Accountable owners define requirements and decision rights. Engineering agents implement solutions with governed templates. Independent controls enforce requirements; evidence from execution and assessment informs assurance and accountable decisions. Findings feed back into governance.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#637987"/></marker></defs>
+<rect width="960" height="600" rx="12" fill="#fff"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#172b3d" text-anchor="middle">
+<rect x="160" y="22" width="640" height="80" rx="8" fill="#f3f7f7" stroke="#17696c" stroke-width="2"/>
+<text x="480" y="49" font-size="23" font-weight="700">Governance and accountable owners</text>
+<text x="480" y="77" font-size="18" fill="#526676">Requirements · decision rights · risk appetite · exceptions</text>
+<path d="M480 102V132" fill="none" stroke="#637987" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="160" y="132" width="640" height="76" rx="8" fill="#f0f5fa" stroke="#426d92" stroke-width="2"/>
+<text x="480" y="159" font-size="22" font-weight="700">Governed Agentic Engineering</text>
+<text x="480" y="185" font-size="18" fill="#526676">Approved patterns · templates · implementation · testing</text>
+<path d="M480 208V238" fill="none" stroke="#637987" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="160" y="238" width="640" height="76" rx="8" fill="#fff8ef" stroke="#a16926" stroke-width="2"/>
+<text x="480" y="265" font-size="22" font-weight="700">Independently enforced controls</text>
+<text x="480" y="291" font-size="18" fill="#526676">Prevention · detection · correction</text>
+<path d="M480 314V344" fill="none" stroke="#637987" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="160" y="344" width="640" height="76" rx="8" fill="#f0f5fa" stroke="#426d92" stroke-width="2"/>
+<text x="480" y="371" font-size="22" font-weight="700">Evidence and continuous assurance</text>
+<text x="480" y="397" font-size="18" fill="#526676">Actual results · coverage · effectiveness · remaining gaps</text>
+<path d="M480 420V450" fill="none" stroke="#637987" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="160" y="450" width="640" height="76" rx="8" fill="#f3f7f7" stroke="#17696c" stroke-width="2"/>
+<text x="480" y="477" font-size="22" font-weight="700">Accountable decision</text>
+<text x="480" y="503" font-size="18" fill="#526676">Authorise release · reject · escalate · accept residual risk</text>
+<path d="M800 488H893V62H805" fill="none" stroke="#637987" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text transform="translate(878 275) rotate(-90)" font-size="17" fill="#526676">Feedback and reassessment</text>
+<text x="480" y="567" font-size="19" font-weight="700" fill="#17696c">Engineering can be delegated. Accountability cannot.</text>
+</g></svg>
