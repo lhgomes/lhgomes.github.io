@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="wordmark" href="{{ '/' | relative_url }}"><span class="monogram" aria-hidden="true">LG</span><span>Luiz Henrique Gomes<small>Architecture Beyond Intent</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/articles/' | relative_url }}"{% if page.url contains '/articles/' %} aria-current="page"{% endif %}>Articles</a>
+      <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>Projects</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,43 @@
+---
+layout: default
+title: Architecture Beyond Intent
+page_class: home
+---
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Enterprise architecture &amp; engineering</p>
+    <h1>Architecture<br>Beyond Intent<span class="accent">.</span></h1>
+    <p class="deck">Exploring how architectural principles become practical, enforceable and verifiable solutions.</p>
+    <div class="hero-actions"><a class="primary" href="{{ '/articles/' | relative_url }}">Explore the articles <span aria-hidden="true">→</span></a><a class="secondary" href="{{ '/projects/' | relative_url }}">Open-source projects</a></div>
+    <p class="topics">AI / Governance / Sovereignty / Engineering</p>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 320 290" xmlns="http://www.w3.org/2000/svg" fill="none">
+      <path d="M44 62 160 9 276 62 160 115Z" fill="#e8eef1" stroke="#7793a4"/>
+      <path d="M44 62v28l116 53 116-53V62M160 115v28" stroke="#7793a4"/>
+      <path d="M44 131 160 78 276 131 160 184Z" fill="#dbe8e9" fill-opacity=".9" stroke="#477b82"/>
+      <path d="M44 131v28l116 53 116-53v-28M160 184v28" stroke="#477b82"/>
+      <path d="M44 200 160 147 276 200 160 253Z" fill="#b9d9d8" fill-opacity=".94" stroke="#21676b"/>
+      <path d="M44 200v28l116 53 116-53v-28M160 253v28" stroke="#21676b"/>
+      <path d="M93 62l67-30 67 30-67 30zM93 131l67-30 67 30-67 30zM93 200l67-30 67 30-67 30z" stroke="#376b73" stroke-dasharray="4 5"/>
+      <circle cx="160" cy="62" r="5" fill="#21676b"/><circle cx="160" cy="131" r="5" fill="#21676b"/><circle cx="160" cy="200" r="5" fill="#21676b"/>
+    </svg>
+    <div class="art-legend"><span>Intent</span><span>Implementation</span><span>Evidence</span></div>
+  </div>
+</section>
+<section class="section">
+  <div class="section-heading"><div><p class="eyebrow">The series</p><h2>Articles</h2></div><a href="{{ '/articles/' | relative_url }}">All articles →</a></div>
+  {% assign latest = site.posts.first %}
+  {% if latest %}
+    <article class="feature"><p class="eyebrow">{{ latest.date | date: "%-d %B %Y" }}{% if latest.edition %} · Edition {{ latest.edition | escape }}{% endif %}</p><h3><a href="{{ latest.url | relative_url }}">{{ latest.title | escape }}</a></h3><p>{{ latest.description | default: latest.excerpt | strip_html | escape }}</p><a href="{{ latest.url | relative_url }}">Read article →</a></article>
+  {% else %}
+    <article class="feature"><p class="eyebrow">Edition 00 · LinkedIn</p><h3>One year at Microsoft!</h3><p>The introduction to Architecture Beyond Intent, reflecting on architecture, hands-on engineering and the decisions behind the solutions we build.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535636796072701952/">Read the introduction on LinkedIn →</a></article>
+  {% endif %}
+</section>
+<section class="section">
+  <div class="section-heading"><div><p class="eyebrow">From design to implementation</p><h2>Open-source projects</h2></div><a href="{{ '/projects/' | relative_url }}">All projects →</a></div>
+  <div class="project-grid">
+    <article class="project"><p class="eyebrow">Agentic AI</p><h3><a href="https://github.com/lhgomes/azure-governed-graph">GovernedGraph</a></h3><p>A reference framework exploring governed agentic AI and human-controlled improvement.</p><a href="https://github.com/lhgomes/azure-governed-graph">View repository →</a></article>
+    <article class="project"><p class="eyebrow">AI governance</p><h3><a href="https://github.com/lhgomes/foundry-agent-policy-remediator">Foundry Agent Policy Remediator</a></h3><p>A reference implementation exploring automated remediation of non-compliant AI agents.</p><a href="https://github.com/lhgomes/foundry-agent-policy-remediator">View repository →</a></article>
+  </div>
+</section>

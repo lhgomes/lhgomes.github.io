@@ -1,0 +1,21 @@
+title: Architecture Beyond Intent
+description: Practical perspectives on enterprise architecture, AI, governance, sovereignty and engineering.
+author: Luiz Henrique Gomes
+url: https://lhgomes.github.io
+baseurl: ""
+lang: en-GB
+markdown: kramdown
+permalink: /articles/:title/
+plugins:
+  - jekyll-feed
+exclude:
+  - README.md
+  - AGENTS.md
+  - Gemfile
+  - Gemfile.lock
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

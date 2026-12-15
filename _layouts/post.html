@@ -1,0 +1,14 @@
+---
+layout: default
+page_class: article-page
+---
+<article>
+  <header class="article-heading">
+    <a class="backlink" href="{{ '/articles/' | relative_url }}">← All articles</a>
+    <p class="eyebrow">Architecture Beyond Intent{% if page.edition %} · Edition {{ page.edition | escape }}{% endif %}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="deck">{{ page.description | escape }}</p>{% endif %}
+    <p class="byline">{{ site.author | escape }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+  </header>
+  <div class="prose">{{ content }}</div>
+</article>
