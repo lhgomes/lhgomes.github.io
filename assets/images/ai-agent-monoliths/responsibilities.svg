@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" role="img" aria-labelledby="title desc">
+<title id="title">Who owns each decision?</title>
+<desc id="desc">A specialised model classifies intent, a business service applies policy, a generative model drafts the reply and the application decides whether to release it.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#637987"/></marker></defs>
+<rect width="960" height="392" fill="#fff" rx="12"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="480" y="43" font-size="26" fill="#172b3d" font-weight="700">Who owns each decision?</text>
+<rect x="16" y="78" width="438" height="128" fill="#f0f5fa" stroke="#426d92" stroke-width="1.7" rx="9"/>
+<text x="235" y="121" font-size="22" fill="#172b3d" font-weight="700">Specialised model</text>
+<text x="235" y="150" font-size="19" fill="#405768" font-weight="400">What does the customer want?</text>
+<text x="235" y="175" font-size="19" fill="#405768" font-weight="400">Classify the request.</text>
+<rect x="506" y="78" width="438" height="128" fill="#f3f7f7" stroke="#17696c" stroke-width="1.7" rx="9"/>
+<text x="725" y="121" font-size="22" fill="#172b3d" font-weight="700">Business service</text>
+<text x="725" y="150" font-size="19" fill="#405768" font-weight="400">What is the customer entitled to?</text>
+<text x="725" y="175" font-size="19" fill="#405768" font-weight="400">Apply the rules to authoritative data.</text>
+<rect x="16" y="240" width="438" height="128" fill="#f0f5fa" stroke="#426d92" stroke-width="1.7" rx="9"/>
+<text x="235" y="283" font-size="22" fill="#172b3d" font-weight="700">Generative model</text>
+<text x="235" y="312" font-size="19" fill="#405768" font-weight="400">How can we say it clearly?</text>
+<text x="235" y="337" font-size="19" fill="#405768" font-weight="400">Draft a response.</text>
+<rect x="506" y="240" width="438" height="128" fill="#f3f7f7" stroke="#17696c" stroke-width="1.7" rx="9"/>
+<text x="725" y="283" font-size="22" fill="#172b3d" font-weight="700">Application</text>
+<text x="725" y="312" font-size="19" fill="#405768" font-weight="400">Can this response be released?</text>
+<text x="725" y="337" font-size="19" fill="#405768" font-weight="400">Enforce the required checks.</text>
+</g>
+</svg>

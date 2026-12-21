@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 348" role="img" aria-labelledby="title desc">
+<title id="title">What can the agent do on its own?</title>
+<desc id="desc">Read access to a loan application allows the agent to retrieve its status. The authority to approve the loan or announce an approval is a separate decision.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#637987"/></marker></defs>
+<rect width="960" height="348" fill="#fff" rx="12"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="480" y="43" font-size="26" fill="#172b3d" font-weight="700">What can the agent do on its own?</text>
+<rect x="30" y="77" width="422" height="142" fill="#f0f5fa" stroke="#426d92" stroke-width="1.7" rx="9"/>
+<text x="241" y="127" font-size="22" fill="#172b3d" font-weight="700">Least privilege</text>
+<text x="241" y="156" font-size="19" fill="#405768" font-weight="400">Which data can the agent access?</text>
+<text x="241" y="181" font-size="19" fill="#405768" font-weight="400">It can read a loan application.</text>
+<rect x="508" y="77" width="422" height="142" fill="#f3f7f7" stroke="#17696c" stroke-width="1.7" rx="9"/>
+<text x="719" y="127" font-size="22" fill="#172b3d" font-weight="700">Least autonomy</text>
+<text x="719" y="156" font-size="19" fill="#405768" font-weight="400">What can it decide or communicate?</text>
+<text x="719" y="181" font-size="19" fill="#405768" font-weight="400">It can report a verified status.</text>
+<rect x="30" y="251" width="900" height="75" fill="#fff8ef" stroke="#a16926" stroke-width="1.7" rx="9"/>
+<text x="480" y="295.5" font-size="22" fill="#172b3d" font-weight="700">Read access alone gives no authority to promise a loan approval.</text>
+</g>
+</svg>
