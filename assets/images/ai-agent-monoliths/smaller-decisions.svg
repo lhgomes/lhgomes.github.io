@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+<title id="title">Smaller questions, independently evaluated</title>
+<desc id="desc">An illustrative classification workflow evaluates intent, scope and clarity in parallel. The application uses the scores to continue, clarify or escalate.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#637987"/></marker></defs>
+<rect width="960" height="390" fill="#fff" rx="12"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="480" y="43" font-size="26" fill="#172b3d" font-weight="700">Smaller questions, independently evaluated</text>
+<text x="480" y="91" font-size="22" fill="#17696c" font-weight="700">Customer request</text>
+<path d="M480 103V122H166V148" stroke="#637987" fill="none" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M480 122H794V148" stroke="#637987" fill="none" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M480 122V148" stroke="#637987" fill="none" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="20" y="150" width="292" height="90" fill="#f0f5fa" stroke="#426d92" stroke-width="1.7" rx="9"/>
+<text x="166" y="188" font-size="22" fill="#172b3d" font-weight="700">Intent</text>
+<text x="166" y="217" font-size="19" fill="#405768" font-weight="400">Information or action?</text>
+<rect x="334" y="150" width="292" height="90" fill="#f0f5fa" stroke="#426d92" stroke-width="1.7" rx="9"/>
+<text x="480" y="188" font-size="22" fill="#172b3d" font-weight="700">Scope</text>
+<text x="480" y="217" font-size="19" fill="#405768" font-weight="400">Is the request supported?</text>
+<rect x="648" y="150" width="292" height="90" fill="#f0f5fa" stroke="#426d92" stroke-width="1.7" rx="9"/>
+<text x="794" y="188" font-size="22" fill="#172b3d" font-weight="700">Clarity</text>
+<text x="794" y="217" font-size="19" fill="#405768" font-weight="400">Is more detail needed?</text>
+<path d="M166 241V267H794V241" stroke="#637987" fill="none" stroke-width="2.2"/>
+<path d="M480 241V291" stroke="#637987" fill="none" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="175" y="293" width="610" height="80" fill="#f3f7f7" stroke="#17696c" stroke-width="1.7" rx="9"/>
+<text x="480" y="326" font-size="22" fill="#172b3d" font-weight="700">Application applies thresholds</text>
+<text x="480" y="355" font-size="19" fill="#405768" font-weight="400">Continue, ask for clarification or escalate</text>
+</g>
+</svg>
